@@ -1,0 +1,338 @@
+[
+  {
+    "id": "cult-paddy",
+    "module": "crop_cultivation",
+    "title": {
+      "te": "వరి (Paddy) సాగు ప్రాథమిక సూచనలు",
+      "en": "Paddy (Rice) Cultivation Basics"
+    },
+    "content": {
+      "te": "ఆంధ్రప్రదేశ్ ఒండ్రు నేలలు మరియు కాలువ నీటి వసతి ఉన్న ప్రాంతాలకు వరి ప్రధాన పంట. ధృవీకరించిన విత్తనాలను ఎంచుకుని, సమయానికి నారుమడి వేసి, 25–30 రోజుల వయస్సున్న నారును నాటాలి. మొదటి 30–40 రోజులలో కలుపు నియంత్రణ ముఖ్యం. ఖచ్చితమైన జిల్లా వారీ రకాల కోసం ANGRAU లేదా మీ రైతు సేవా కేంద్రం (RSK) ను సంప్రదించండి.",
+      "en": "Paddy is a primary crop across Andhra Pradesh alluvial plains and irrigated belts. Select certified seed varieties, transplant healthy seedlings around 25–30 days old, and keep fields weed-free during the first 30–40 days. Check district-specific varieties and sowing calendars with ANGRAU or your local Rythu Seva Kendra (RSK)."
+    },
+    "sourceUrl": "https://angrau.ac.in",
+    "sourceLabel": {
+      "te": "ANGRAU (ఆంధ్రప్రదేశ్ వ్యవసాయ విశ్వవిద్యాలయం)",
+      "en": "ANGRAU (AP Agricultural University)"
+    },
+    "verificationStatus": "official_reference",
+    "lastVerifiedDate": "2026-12-30",
+    "keywords": [
+      "paddy",
+      "rice",
+      "వరి",
+      "బియ్యం",
+      "నారుమడి",
+      "నాట్లు",
+      "vari",
+      "transplant",
+      "how to grow paddy",
+      "paddy cultivation"
+    ]
+  },
+  {
+    "id": "cult-chilli-cotton",
+    "module": "crop_cultivation",
+    "title": {
+      "te": "మిర్చి & పత్తి సాగు ప్రాథమిక సూచనలు",
+      "en": "Chilli & Cotton Cultivation Basics"
+    },
+    "content": {
+      "te": "నల్ల రేగడి నేలల్లో తేమ నిల్వ ఎక్కువ కాబట్టి మిర్చి మరియు పత్తి బాగా పెరుగుతాయి. వర్షపు నీరు నిలవకుండా మురుగు కాలువలు ఏర్పాటు చేయాలి. విత్తన ఎంపిక మరియు నాటే దూరాన్ని మీ జిల్లా ANGRAU / RSK సిఫార్సుల ప్రకారం పాటించండి. పప్పుధాన్యాలతో పంట మార్పిడి చేస్తే నేల ఆరోగ్యం పెరుగుతుంది.",
+      "en": "Chilli and cotton are well-suited to moisture-retaining black soils common in Guntur, Prakasam, and Rayalaseema belts. Maintain proper drainage channels against waterlogging, follow ANGRAU/RSK-recommended seed varieties and spacing, and rotate with pulses to protect soil health."
+    },
+    "sourceUrl": "https://angrau.ac.in",
+    "sourceLabel": {
+      "te": "ANGRAU అధికారిక సూచన",
+      "en": "ANGRAU Official Reference"
+    },
+    "verificationStatus": "official_reference",
+    "lastVerifiedDate": "2026-12-30",
+    "keywords": [
+      "chilli",
+      "cotton",
+      "mirchi",
+      "patti",
+      "మిర్చి",
+      "మిరప",
+      "పత్తి",
+      "సాగు",
+      "grow cotton",
+      "grow chilli"
+    ]
+  },
+  {
+    "id": "cult-groundnut-pulses",
+    "module": "crop_cultivation",
+    "title": {
+      "te": "వేరుశనగ, మొక్కజొన్న & పప్పుధాన్యాల సాగు",
+      "en": "Groundnut, Maize & Pulses Cultivation"
+    },
+    "content": {
+      "te": "ఎర్ర మరియు ఇసుక నేలల్లో వేరుశనగ, కంది, రాగి/సజ్జ వంటి పంటలు అనుకూలంగా ఉంటాయి. ఖరీఫ్ తర్వాత నిల్వ తేమతో రబీలో శనగ, మినుము, పెసర సాగు చేయడం వల్ల తక్కువ ఖర్చుతో నేలలో నైట్రోజన్ పెరుగుతుంది. సీజన్, నేల రకం ఆధారంగా 'పంట సూచనలు' ట్యాబ్‌లో కూడా చూడవచ్చు.",
+      "en": "Red and sandy loam soils support groundnut, red gram, and millets. Following Kharif with residual-moisture rabi pulses (Bengal gram, black gram, green gram) cuts input costs and naturally enriches soil nitrogen. You can also use the Crop Guidance screen to pick by location, season, and soil type."
+    },
+    "sourceUrl": "https://angrau.ac.in",
+    "sourceLabel": {
+      "te": "ANGRAU అధికారిక సూచన",
+      "en": "ANGRAU Official Reference"
+    },
+    "verificationStatus": "official_reference",
+    "lastVerifiedDate": "2026-12-30",
+    "keywords": [
+      "groundnut",
+      "maize",
+      "pulses",
+      "red gram",
+      "black gram",
+      "green gram",
+      "bengal gram",
+      "millet",
+      "ragi",
+      "cultivation",
+      "sowing",
+      "crop",
+      "వేరుశనగ",
+      "మొక్కజొన్న",
+      "కంది",
+      "మినుము",
+      "పెసర",
+      "శనగ",
+      "రాగి",
+      "పంట",
+      "సాగు",
+      "విత్తడం",
+      "ఏ పంట వేయాలి",
+      "which crop"
+    ]
+  },
+  {
+    "id": "fert-balanced",
+    "module": "fertilizers_seeds",
+    "title": {
+      "te": "ఎరువుల నిర్వహణ (Soil Health Card ఆధారంగా)",
+      "en": "Balanced Fertilizer Management"
+    },
+    "content": {
+      "te": "అంచనాతో కాకుండా భూసార పరీక్ష (Soil Health Card) ఆధారంగా మాత్రమే యూరియా, డిఏపి మరియు పొటాష్ ఎరువులను వాడాలి. పశువుల ఎరువు, కంపోస్ట్ లేదా పచ్చిరొట్ట పైర్లు (జీలుగ/జనుము) నేల సారాన్ని పెంచి రసాయన ఎరువుల ఖర్చును తగ్గిస్తాయి. మీ పంటకు సరైన మోతాదును మండల వ్యవసాయ అధికారి / RSK వద్ద నిర్ధారించుకోండి.",
+      "en": "Always base urea, DAP, and potash use on a Soil Health Card test instead of guesswork. Combining organic manure, compost, or green manure (dhaincha/sunhemp) improves soil fertility and reduces chemical input costs. Confirm exact crop-stage dosage with your local Agriculture Officer or RSK."
+    },
+    "sourceUrl": "https://soilhealth.dac.gov.in",
+    "sourceLabel": {
+      "te": "భారత ప్రభుత్వ Soil Health Card పోర్టల్",
+      "en": "Soil Health Card Portal (GoI)"
+    },
+    "verificationStatus": "official_reference",
+    "lastVerifiedDate": "2026-12-30",
+    "keywords": [
+      "fertilizer",
+      "fertiliser",
+      "urea",
+      "dap",
+      "npk",
+      "potash",
+      "manure",
+      "compost",
+      "organic",
+      "eruvu",
+      "ఎరువు",
+      "ఎరువులు",
+      "యూరియా",
+      "డిఏపి",
+      "పొటాష్",
+      "సేంద్రియ",
+      "పశువుల ఎరువు",
+      "కంపోస్ట్"
+    ]
+  },
+  {
+    "id": "seeds-certified",
+    "module": "fertilizers_seeds",
+    "title": {
+      "te": "ధృవీకరించిన నాణ్యమైన విత్తనాల ఎంపిక",
+      "en": "Certified Quality Seeds & SeedNet"
+    },
+    "content": {
+      "te": "ఎల్లప్పుడూ అధికారిక ట్యాగ్ ఉన్న ధృవీకరించిన (certified) విత్తనాలనే కొనుగోలు చేసి రసీదు భద్రపరుచుకోండి. నాణ్యమైన విత్తనాల రకాలు మరియు సమాచారం కోసం seednet.gov.in పోర్టల్ లేదా మీ గ్రామ రైతు సేవా కేంద్రం (RSK) ను సంప్రదించండి. విత్తడానికి ముందు విత్తన శుద్ధి గురించి వ్యవసాయ సహాయకులను అడిగి తెలుసుకోండి.",
+      "en": "Always buy tagged, certified seeds with a valid purchase bill. Check quality seed information and notified varieties via the national SeedNet portal (seednet.gov.in) or your local Rythu Seva Kendra (RSK). Ask your agriculture assistant about recommended seed treatment before sowing."
+    },
+    "sourceUrl": "https://seednet.gov.in",
+    "sourceLabel": {
+      "te": "SeedNet India (భారత ప్రభుత్వం)",
+      "en": "SeedNet India (Government of India)"
+    },
+    "verificationStatus": "official_reference",
+    "lastVerifiedDate": "2026-12-30",
+    "keywords": [
+      "seed",
+      "seeds",
+      "seednet",
+      "certified seed",
+      "seed treatment",
+      "variety",
+      "విత్తనం",
+      "విత్తనాలు",
+      "విత్తన శుద్ధి",
+      "రకం",
+      "vithanalu"
+    ]
+  },
+  {
+    "id": "soil-health-card",
+    "module": "soil_health",
+    "title": {
+      "te": "నేల ఆరోగ్యం & సాయిల్ హెల్త్ కార్డ్",
+      "en": "Soil Health & Soil Health Card"
+    },
+    "content": {
+      "te": "సాయిల్ హెల్త్ కార్డ్ పథకం ద్వారా రైతుల పొలంలోని మట్టిని పరీక్షించి నత్రజని, ఫాస్ఫరస్, పొటాష్ మరియు సూక్ష్మపోషకాల స్థితిని తెలియజేస్తారు. వేసవిలో లోతు దుక్కి చేయడం, పంట మార్పిడి మరియు సేంద్రియ ఎరువుల వాడకం ద్వారా నేల ఆరోగ్యాన్ని కాపాడుకోవచ్చు. పూర్తి వివరాల కోసం soilhealth.dac.gov.in లేదా RSK ను సంప్రదించండి.",
+      "en": "The Government of India's Soil Health Card portal (soilhealth.dac.gov.in) helps farmers get soil nutrient status tested (N, P, K, pH, and micronutrients). Deep summer ploughing, pulse crop rotation, and organic matter protect long-term soil fertility. Contact your local RSK to arrange soil sampling."
+    },
+    "sourceUrl": "https://soilhealth.dac.gov.in",
+    "sourceLabel": {
+      "te": "Soil Health Card అధికారిక పోర్టల్",
+      "en": "Soil Health Card Official Portal"
+    },
+    "verificationStatus": "official_reference",
+    "lastVerifiedDate": "2026-12-30",
+    "keywords": [
+      "soil",
+      "soil health",
+      "soil test",
+      "soil testing",
+      "ph",
+      "black soil",
+      "red soil",
+      "alluvial",
+      "sandy loam",
+      "fertility",
+      "మట్టి",
+      "నేల",
+      "నేల ఆరోగ్యం",
+      "భూసార పరీక్ష",
+      "మట్టి పరీక్ష",
+      "నల్ల నేల",
+      "ఎర్ర నేల",
+      "ఒండ్రు నేల"
+    ]
+  },
+  {
+    "id": "irrigation-pmksy",
+    "module": "irrigation",
+    "title": {
+      "te": "నీటి పారుదల & డ్రిప్ / స్ప్రింక్లర్ (PMKSY)",
+      "en": "Irrigation & Micro-Irrigation (PMKSY)"
+    },
+    "content": {
+      "te": "అధిక ఎండ ఉన్నప్పుడు మధ్యాహ్నం బదులు ఉదయం లేదా సాయంత్రం తడి ఇవ్వడం వల్ల నీటి ఆవిరి నష్టం తగ్గుతుంది. వర్షం అవకాశం ఎక్కువగా ఉంటే తడి పెట్టడాన్ని వాయిదా వేయండి. డ్రిప్ మరియు స్ప్రింక్లర్ (Per Drop More Crop) పథకం వివరాల కోసం అధికారిక పోర్టల్ pmksy.gov.in ను చూడండి — ప్రస్తుత రాష్ట్ర రాయితీ శాతం మరియు అర్హతను RSK లో నిర్ధారించుకోండి.",
+      "en": "Irrigate early morning or late evening during hot weather to minimize evaporation, and pause watering when rain is forecast. For micro-irrigation (drip/sprinkler under Per Drop More Crop), check the official PMKSY portal (pmksy.gov.in). Confirm current AP subsidy rules and eligibility directly with your local RSK or Horticulture/Agriculture office."
+    },
+    "sourceUrl": "https://pmksy.gov.in",
+    "sourceLabel": {
+      "te": "PMKSY అధికారిక పోర్టల్",
+      "en": "PMKSY Official Portal"
+    },
+    "verificationStatus": "official_reference",
+    "lastVerifiedDate": "2026-12-30",
+    "keywords": [
+      "irrigation",
+      "water",
+      "watering",
+      "irrigate",
+      "drip",
+      "sprinkler",
+      "pmksy",
+      "micro irrigation",
+      "drainage",
+      "నీరు",
+      "నీటి పారుదల",
+      "తడి",
+      "డ్రిప్",
+      "స్ప్రింక్లర్",
+      "కాలువ",
+      "నీరు ఎప్పుడు",
+      "neeru"
+    ]
+  },
+  {
+    "id": "disease-referral",
+    "module": "crop_diseases",
+    "title": {
+      "te": "పంట తెగులు & పురుగుల సమస్యలపై సురక్షిత సూచన",
+      "en": "Safe Crop Disease & Pest Guidance"
+    },
+    "content": {
+      "te": "అగ్రి వాయిస్ పంట వ్యాధులను తుదిగా నిర్ధారించదు లేదా పురుగుల మందుల మోతాదును సూచించదు. ఆకులపై మచ్చలు, పసుపు రంగు లేదా పురుగుల లక్షణాలు కనిపిస్తే, 'పంట తెగులు సహాయం' ట్యాబ్‌లో ఫోటో అప్‌లోడ్ చేయవచ్చు లేదా నేరుగా మీ మండల వ్యవసాయ అధికారి / RSK ను సంప్రదించండి. ఉచిత సహాయం కోసం కిసాన్ కాల్ సెంటర్ 1800-180-1551 కు కాల్ చేయండి.",
+      "en": "Agri Voice never replaces an agronomist and does not prescribe pesticide chemical doses. If you see leaf spots, yellowing, or pest damage, you can use the Crop Disease Check screen to submit a clear photo (when Live AI is enabled) or visit your local Agriculture Officer / RSK. For free expert advice, call the Kisan Call Centre at 1800-180-1551."
+    },
+    "sourceUrl": "https://angrau.ac.in",
+    "sourceLabel": {
+      "te": "కిసాన్ కాల్ సెంటర్ (1800-180-1551) • ANGRAU",
+      "en": "Kisan Call Centre (1800-180-1551) • ANGRAU"
+    },
+    "verificationStatus": "expert_referral",
+    "lastVerifiedDate": "2026-12-30",
+    "keywords": [
+      "disease",
+      "pest",
+      "insect",
+      "worm",
+      "fungus",
+      "blight",
+      "rot",
+      "wilt",
+      "spot",
+      "yellow",
+      "pesticide",
+      "insecticide",
+      "spray",
+      "medicine",
+      "dose",
+      "dosage",
+      "తెగులు",
+      "పురుగు",
+      "మందు",
+      "మచ్చలు",
+      "ఆకులు",
+      "రోగం",
+      "కుళ్లు",
+      "tegulu",
+      "purugu"
+    ]
+  },
+  {
+    "id": "market-official",
+    "module": "market_prices",
+    "title": {
+      "te": "అధికారిక మండీ మార్కెట్ ధరలు (AGMARKNET / e-NAM)",
+      "en": "Official Market Prices (AGMARKNET / e-NAM)"
+    },
+    "content": {
+      "te": "అగ్రి వాయిస్ ఎప్పుడూ నకిలీ లేదా అంచనా మార్కెట్ ధరలను చూపించదు. తాజా అధికారిక మండీ ధరల కోసం హోమ్‌లోని 'మార్కెట్ ధరలు' విభాగాన్ని తెరవండి లేదా నేరుగా agmarknet.gov.in / enam.gov.in పోర్టల్స్‌లో మీ జిల్లా మరియు పంట పేరుతో తనిఖీ చేయండి.",
+      "en": "Agri Voice never generates fictional or estimated market prices. Open the Market Prices screen on Home (powered by the official data.gov.in AGMARKNET API when DATA_GOV_API_KEY is configured), or check live rates directly on agmarknet.gov.in and enam.gov.in."
+    },
+    "sourceUrl": "https://agmarknet.gov.in",
+    "sourceLabel": {
+      "te": "AGMARKNET అధికారిక పోర్టల్",
+      "en": "AGMARKNET Official Portal"
+    },
+    "verificationStatus": "official_reference",
+    "lastVerifiedDate": "2026-12-30",
+    "keywords": [
+      "market price",
+      "mandi price",
+      "mandi",
+      "price",
+      "rate",
+      "agmarknet",
+      "enam",
+      "quintal",
+      "మార్కెట్ ధర",
+      "మండీ ధర",
+      "ధర",
+      "రేటు",
+      "క్వింటాల్",
+      "dhara"
+    ]
+  }
+]

@@ -1,0 +1,88 @@
+import type { APLocation } from '../types';
+
+export const AP_LOCATIONS: APLocation[] = [
+  {
+    id: 'guntur',
+    name: { te: 'గుంటూరు', en: 'Guntur' },
+    district: { te: 'గుంటూరు జిల్లా', en: 'Guntur District' },
+    lat: 16.3067,
+    lon: 80.4365,
+  },
+  {
+    id: 'vijayawada',
+    name: { te: 'విజయవాడ', en: 'Vijayawada' },
+    district: { te: 'ఎన్టీఆర్ జిల్లా', en: 'NTR District' },
+    lat: 16.5062,
+    lon: 80.648,
+  },
+  {
+    id: 'tirupati',
+    name: { te: 'తిరుపతి', en: 'Tirupati' },
+    district: { te: 'తిరుపతి జిల్లా', en: 'Tirupati District' },
+    lat: 13.6288,
+    lon: 79.4192,
+  },
+  {
+    id: 'visakhapatnam',
+    name: { te: 'విశాఖపట్నం', en: 'Visakhapatnam' },
+    district: { te: 'విశాఖపట్నం జిల్లా', en: 'Visakhapatnam District' },
+    lat: 17.6868,
+    lon: 83.2185,
+  },
+  {
+    id: 'kurnool',
+    name: { te: 'కర్నూలు', en: 'Kurnool' },
+    district: { te: 'కర్నూలు జిల్లా', en: 'Kurnool District' },
+    lat: 15.8281,
+    lon: 78.0373,
+  },
+  {
+    id: 'anantapur',
+    name: { te: 'అనంతపురం', en: 'Anantapur' },
+    district: { te: 'అనంతపురం జిల్లా', en: 'Anantapur District' },
+    lat: 14.6819,
+    lon: 77.6006,
+  },
+  {
+    id: 'nellore',
+    name: { te: 'నెల్లూరు', en: 'Nellore' },
+    district: { te: 'ఎస్పీఎస్ఆర్ నెల్లూరు', en: 'SPSR Nellore' },
+    lat: 14.4426,
+    lon: 79.9865,
+  },
+  {
+    id: 'rajahmundry',
+    name: { te: 'రాజమండ్రి', en: 'Rajahmundry' },
+    district: { te: 'తూర్పు గోదావరి', en: 'East Godavari' },
+    lat: 17.0005,
+    lon: 81.804,
+  },
+  {
+    id: 'kakinada',
+    name: { te: 'కాకినాడ', en: 'Kakinada' },
+    district: { te: 'కాకినాడ జిల్లా', en: 'Kakinada District' },
+    lat: 16.9891,
+    lon: 82.2475,
+  },
+  {
+    id: 'ongole',
+    name: { te: 'ఒంగోలు', en: 'Ongole' },
+    district: { te: 'ప్రకాశం జిల్లా', en: 'Prakasam District' },
+    lat: 15.5057,
+    lon: 80.0499,
+  },
+  {
+    id: 'kadapa',
+    name: { te: 'కడప', en: 'Kadapa' },
+    district: { te: 'వైఎస్ఆర్ కడప', en: 'YSR Kadapa' },
+    lat: 14.4673,
+    lon: 78.8242,
+  },
+  {
+    id: 'eluru',
+    name: { te: 'ఏలూరు', en: 'Eluru' },
+    district: { te: 'ఏలూరు జిల్లా', en: 'Eluru District' },
+    lat: 16.7107,
+    lon: 81.0952,
+  },
+];
